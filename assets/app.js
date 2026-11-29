@@ -41,3 +41,10 @@ Object.assign(dict.de,{"category.web":"Webdesign","category.pc":"Laptop- & PC-Se
 Object.assign(dict.it,{"category.web":"Web design","category.pc":"Assistenza laptop e PC","category.phone":"Riparazione smartphone","category.auto":"Diagnosi auto","category.more":"Scopri il servizio","category.choose":"Scegli il tuo servizio","category.back":"Torna alla home"});
 Object.assign(dict.hu,{"category.web":"Weboldaltervezés","category.pc":"Laptop- és PC-szerviz","category.phone":"Telefonjavítás","category.auto":"Autódiagnosztika","category.more":"Szolgáltatás megtekintése","category.choose":"Válasszon szolgáltatást","category.back":"Vissza a főoldalra"});
 setLang(getInitialLang());
+
+// Category-specific pricing labels and mobile anchor navigation.
+Object.assign(dict.de,{"category.pcPrice":"Preise für Laptop- und PC-Service","category.phonePrice":"Preise für Smartphone-Reparaturen"});
+Object.assign(dict.it,{"category.pcPrice":"Prezzi per assistenza laptop e PC","category.phonePrice":"Prezzi per riparazioni smartphone"});
+Object.assign(dict.hu,{"category.pcPrice":"Laptop- és PC-szerviz árak","category.phonePrice":"Telefonjavítási árak"});
+setLang(getInitialLang());
+if(menu&&nav){nav.addEventListener('click',event=>{if(event.target.closest('a')){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}});}
