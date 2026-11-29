@@ -108,6 +108,11 @@
   }
 }
 </style>
+<style>
+.category-home{width:min(1120px,calc(100% - 36px));margin:0 auto;padding:132px 0 64px}.category-intro{text-align:center;max-width:800px;margin:0 auto 30px}.category-intro h1{font-size:clamp(38px,5vw,64px);letter-spacing:-.045em;line-height:1.06;margin:12px 0 16px}.category-intro .accent{color:var(--cyan)}.category-intro p:not(.eyebrow){color:#d6e1ec;line-height:1.65}.category-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.category-grid .category-tile{position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:13px;min-height:235px;padding:clamp(23px,4vw,42px);overflow:hidden;text-decoration:none;color:inherit;isolation:isolate}.category-tile:before{content:'';position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at top right,rgba(21,139,255,.22),transparent 66%)}.category-tile svg{width:54px;height:54px;color:var(--cyan);filter:drop-shadow(0 0 12px rgba(62,216,255,.3))}.category-grid .category-tile h3{font-size:clamp(21px,2.5vw,30px);margin:0;line-height:1.2}.category-grid .category-tile p{font-size:15px;max-width:42ch}.category-tile .category-link{display:flex;align-items:center;gap:8px;color:var(--cyan);font-size:15px;font-weight:700;margin-top:6px}.category-tile:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}.category-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:30px}.category-detail .subpage-hero{display:block}.category-detail .subpage-copy{max-width:900px}.category-detail .preview-section{width:100%;padding-bottom:36px}.category-detail .detail-card{max-width:850px;min-height:0;padding:clamp(24px,4vw,44px)}.category-detail .detail-card h3{font-size:24px}.category-detail .detail-card p,.category-detail .detail-card li{font-size:17px;line-height:1.7}.category-detail .detail-card ul{margin:16px 0 22px!important}.category-detail .detail-card:hover{transform:none}.category-detail .subpage-copy h1{overflow-wrap:break-word}
+@media(max-width:760px){.category-home{padding-top:26px;width:calc(100% - 26px)}.category-grid{grid-template-columns:1fr;gap:14px}.category-grid .category-tile{min-height:190px;padding:24px}.category-tile svg{width:42px;height:42px}.category-detail .subpage-main{padding-top:24px!important}}
+@media(prefers-reduced-motion:reduce){.category-tile{transition:none}.category-tile:hover{transform:none}}
+</style>
 </head>
 <body>
   <div class="page-bg" aria-hidden="true"></div>
@@ -134,84 +139,16 @@
     </div>
   </header>
 
-  <main>
-    <section class="hero" id="top">
-      <div class="hero-content reveal">
-        <p class="eyebrow" data-i18n="hero.eyebrow">DIGITALE LÖSUNGEN AUS SÜDTIROL</p>
-        <h1><span data-i18n="hero.line1">Ihre Vision.</span><br><span class="accent" data-i18n="hero.line2">Digital umgesetzt.</span></h1>
-        <p class="hero-copy" data-i18n="hero.copy">Webdesign, Computer- und Smartphone-Service sowie Fahrzeugtechnik für die VW-Gruppe in Südtirol – für Unternehmen und Privatpersonen.</p>
-        <div class="hero-buttons">
-          <a class="btn btn-primary" href="kontakt.html" data-i18n="hero.primary">Kostenloses Erstgespräch</a>
-          <a class="btn btn-ghost" href="referenzen.html" data-i18n="hero.secondary">Referenzen ansehen</a>
-        </div>
-        <div class="trust-row">
-          <span>✓ <b data-i18n="trust.personal">Persönlich</b></span>
-          <span>✓ <b data-i18n="trust.languages">3 Sprachen</b></span>
-          <span>✓ <b data-i18n="trust.fast">Schnelle Umsetzung</b></span>
-        </div>
-      </div>
-
-      <div class="hero-visual reveal delay">
-        <div class="ambient-glow"></div>
-        <div class="laptop" aria-label="Webseiten-Vorschau">
-          <div class="laptop-lid">
-            <div class="camera"></div>
-            <div class="screen">
-              <div class="mini-nav">
-                <span class="mini-logo"><b>MD</b><small>MAHLI DIGITAL</small></span>
-                <span>Start</span><span>Leistungen</span><span>Referenzen</span>
-              </div>
-              <div class="mini-copy">
-                <small>MAHLI DIGITAL</small>
-                <strong data-i18n="mock.title">Digitale Lösungen<br>für Ihr Unternehmen.</strong>
-                <em data-i18n="mock.sub">Modern. Schnell. Persönlich.</em>
-                <button data-i18n="mock.button">Projekt starten</button>
-              </div>
-            </div>
-          </div>
-          <div class="laptop-deck">
-            <div class="keyboard" aria-hidden="true">
-              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-            </div>
-            <div class="trackpad"></div>
-          </div>
-          <div class="laptop-front-lip"></div>
-        </div>
-        <div class="phone">
-          <div class="phone-notch"></div>
-          <small>MAHLI<br>DIGITAL</small>
-          <strong data-i18n="phone.title">Ihre Website.<br>Auf jedem Gerät.</strong>
-          <span class="phone-line"></span><span class="phone-line short"></span>
-          <a href="kontakt.html" data-i18n="phone.button">Kontakt</a>
-        </div>
-        <div class="performance"><b>98+</b><span data-i18n="performance">Performance</span></div>
-      </div>
-    </section>
-
-    <section class="quick-benefits glass-strip reveal">
-      <article><span class="icon">◈</span><div><h3 data-i18n="benefit.design">Modernes Design</h3><p data-i18n="benefit.designText">Individuell und markengerecht</p></div></article>
-      <article><span class="icon">▯</span><div><h3 data-i18n="benefit.mobile">Mobil optimiert</h3><p data-i18n="benefit.mobileText">Perfekt auf allen Geräten</p></div></article>
-      <article><span class="icon">⌁</span><div><h3 data-i18n="benefit.speed">Schnell & sicher</h3><p data-i18n="benefit.speedText">Beste Performance</p></div></article>
-      <article><span class="icon">◎</span><div><h3 data-i18n="benefit.custom">Individuell</h3><p data-i18n="benefit.customText">Für Ihre Ziele entwickelt</p></div></article>
-      <article><span class="icon">♙</span><div><h3 data-i18n="benefit.support">Persönlicher Support</h3><p data-i18n="benefit.supportText">Direkt und zuverlässig</p></div></article>
-    </section>
-
-    <section class="preview-section reveal">
-      <div class="section-head"><div><p class="eyebrow" data-i18n="services.kicker">WAS WIR MACHEN</p><h2 data-i18n="services.title">Unsere Leistungen</h2></div><a href="leistungen.html" data-i18n="services.all">Alle Leistungen ansehen →</a></div>
-      <div class="service-grid">
-        <article class="glass-card"><span>▣</span><h3 data-i18n="services.web">Webdesign</h3><p data-i18n="services.webText">Individuelle, moderne Webseiten, die begeistern und überzeugen.</p></article>
-        <article class="glass-card"><span>◎</span><h3 data-i18n="services.multi">Mehrsprachige Webseiten</h3><p data-i18n="services.multiText">Deutsch, Italienisch und Ungarisch für mehr Reichweite.</p></article>
-        <article class="glass-card"><span>⌕</span><h3 data-i18n="services.seo">SEO & Google</h3><p data-i18n="services.seoText">Bessere Sichtbarkeit bei Google und mehr Kunden.</p></article>
-        <article class="glass-card"><span>⌖</span><h3 data-i18n="services.maps">Google Maps</h3><p data-i18n="services.mapsText">Lokale Auffindbarkeit und ein starker Unternehmenseintrag.</p></article>
-        <article class="glass-card"><span>⚙</span><h3 data-i18n="services.care">Wartung & Support</h3><p data-i18n="services.careText">Regelmäßige Updates, Backups und schnelle Hilfe.</p></article>
-        <article class="glass-card"><span>✉</span><h3 data-i18n="services.domain">Domain & E-Mail</h3><p data-i18n="services.domainText">Eigene Domain und professionelle E-Mail-Adressen.</p></article>
-      </div>
-    </section>
-<section id="it-service" class="preview-section reveal" style="margin-top:40px;scroll-margin-top:140px"><div class="section-head"><div><p class="eyebrow" data-i18n="repair.kicker">IT- &amp; GERÄTESERVICE</p><h2 data-i18n="repair.title">Technik, die wieder funktioniert.</h2><p data-i18n="repair.intro">Persönliche Unterstützung für Computer, Laptops und Smartphones.</p></div></div><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px"><article class="glass-card" style="padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;align-items:flex-start;gap:12px"><svg aria-hidden="true" width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="3" width="16" height="13" rx="2"/><path d="M2 20h20M8 20l1-4m6 0 1 4"/></svg><h3 data-i18n="repair.pc">Computer- &amp; Laptop-Service</h3><p data-i18n="repair.pcText">Fehlerdiagnose, Reparatur, Aufrüstung und Installation.</p><a class="btn btn-ghost" style="margin-top:auto" href="leistungen.html#it-service" data-i18n="repair.more">IT-Service entdecken →</a></article><article class="glass-card" style="padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;align-items:flex-start;gap:12px"><svg aria-hidden="true" width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5h4m-3 14h2"/></svg><h3 data-i18n="repair.phone">Smartphone-Service</h3><p data-i18n="repair.phoneText">Displaytausch, Akkutausch und Reparaturen je nach Modell und Defekt.</p><a class="btn btn-ghost" style="margin-top:auto" href="leistungen.html#it-service" data-i18n="repair.more">IT-Service entdecken →</a></article></div></section>
-<section id="vehicle-service" class="preview-section reveal" style="margin-top:40px;scroll-margin-top:140px"><div class="section-head"><div><p class="eyebrow" data-i18n="auto.kicker">FAHRZEUGTECHNIK · VW-GRUPPE</p><h2 data-i18n="auto.title">Diagnose, Updates &amp; Nachrüstung.</h2><p data-i18n="auto.intro">Digitale Fahrzeuglösungen für Volkswagen, Audi, Škoda, SEAT und CUPRA.</p><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:16px"><span style="font-weight:700;border:1px solid rgba(255,255,255,.22);border-radius:8px;padding:6px 12px">Volkswagen</span><span style="font-weight:700;border:1px solid rgba(255,255,255,.22);border-radius:8px;padding:6px 12px">Audi</span><span style="font-weight:700;border:1px solid rgba(255,255,255,.22);border-radius:8px;padding:6px 12px">Škoda</span><span style="font-weight:700;border:1px solid rgba(255,255,255,.22);border-radius:8px;padding:6px 12px">SEAT</span><span style="font-weight:700;border:1px solid rgba(255,255,255,.22);border-radius:8px;padding:6px 12px">CUPRA</span></div></div></div><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:20px"><article class="glass-card" style="padding:clamp(20px,3vw,30px);display:flex;flex-direction:column;align-items:flex-start;gap:12px"><svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l6-3 6 3 6-3v13l-6 3-6-3-6 3zM9 4v13m6-10v13"/></svg><h3 data-i18n="auto.update">Navigations- &amp; Softwareupdates</h3><p data-i18n="auto.updateText">Aktualisierung von Navigationskarten und kompatibler Infotainment-Software, zum Beispiel Audi MMI und VW Discover Media / Pro.</p></article><article class="glass-card" style="padding:clamp(20px,3vw,30px);display:flex;flex-direction:column;align-items:flex-start;gap:12px"><svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-6 4 12 3-6h5"/><rect x="2" y="3" width="20" height="18" rx="3"/></svg><h3 data-i18n="auto.diag">Fehlerdiagnose</h3><p data-i18n="auto.diagText">Fehlerspeicher auslesen, Fehlercodes erläutern und elektronische Systeme mit geeigneter Diagnose prüfen.</p></article><article class="glass-card" style="padding:clamp(20px,3vw,30px);display:flex;flex-direction:column;align-items:flex-start;gap:12px"><svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6l-6 6 6 6m8-12l6 6-6 6M14 4l-4 16"/></svg><h3 data-i18n="auto.coding">Codierung &amp; Freischaltung</h3><p data-i18n="auto.codingText">Vorhandene Komfort- und Zusatzfunktionen aktivieren, Einstellungen anpassen und kompatible Steuergeräte codieren.</p></article><article class="glass-card" style="padding:clamp(20px,3vw,30px);display:flex;flex-direction:column;align-items:flex-start;gap:12px"><svg aria-hidden="true" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M9 8h6m-6 4h6m-4 6h2"/></svg><h3 data-i18n="auto.connect">Apple CarPlay &amp; Android Auto</h3><p data-i18n="auto.connectText">Nachrüstung und Einrichtung kompatibler CarPlay- und Android-Auto-Lösungen sowie Unterstützung bei Verbindungsproblemen.</p></article></div><p style="font-size:.86rem;opacity:.8;margin-top:18px;line-height:1.6" data-i18n="auto.note">Verfügbarkeit abhängig von Fahrzeug, Baujahr, Ausstattung, Softwarestand und zulässigen Funktionen. Keine Vertragswerkstatt der genannten Marken.</p><a class="btn btn-primary" href="leistungen.html#vehicle-service" data-i18n="auto.more">Fahrzeugservices entdecken →</a></section>
-  </main>
+  <main id="top"><section class="category-home"><div class="category-intro"><p class="eyebrow" data-i18n="hero.eyebrow">DIGITALE LÖSUNGEN AUS SÜDTIROL</p><h1><span data-i18n="hero.line1">Ihre Vision.</span> <span class="accent" data-i18n="hero.line2">Digital umgesetzt.</span></h1><p data-i18n="hero.copy">Webdesign, Computer- und Smartphone-Service sowie Fahrzeugtechnik für die VW-Gruppe in Südtirol.</p><h2 data-i18n="category.choose">Wählen Sie Ihren Service</h2></div><div id="services"><div class="category-grid"><a class="category-tile glass-card" href="webdesign.html"><svg aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="42" height="32" rx="4"/><path d="M3 12h42M10 8h1m4 0h1m4 0h1M17 20l-5 5 5 5m14-10 5 5-5 5m-5-12-4 14M17 43h14m-7-7v7"/></svg><h3 data-i18n="category.web">Webdesign</h3><p data-i18n="services.webText">Individuelle, moderne Webseiten, die begeistern und überzeugen.</p><span class="category-link"><span data-i18n="category.more">Leistung entdecken</span> <span aria-hidden="true">→</span></span></a>
+<a class="category-tile glass-card" href="computer-service.html"><svg aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="5" width="34" height="27" rx="3"/><path d="M7 32 2 39h44l-5-7M19 39h10M17 17l5 5 9-10"/></svg><h3 data-i18n="category.pc">Laptop- &amp; PC-Service</h3><p data-i18n="repair.pcText">Fehlerdiagnose, Reparatur, Aufrüstung und Installation.</p><span class="category-link"><span data-i18n="category.more">Leistung entdecken</span> <span aria-hidden="true">→</span></span></a>
+<a class="category-tile glass-card" href="phone-repair.html"><svg aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="13" y="2" width="22" height="44" rx="5"/><path d="M20 7h8m-6 34h4m-7-26 10 10m0-10L19 25"/></svg><h3 data-i18n="category.phone">Smartphone-Reparatur</h3><p data-i18n="repair.phoneText">Displaytausch, Akkutausch und Reparaturen je nach Modell und Defekt.</p><span class="category-link"><span data-i18n="category.more">Leistung entdecken</span> <span aria-hidden="true">→</span></span></a>
+<a class="category-tile glass-card" href="auto-diagnostics.html"><svg aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 29 10 17q1-4 5-4h18q4 0 5 4l3 12M6 29h36v10H6zM10 39v4m28-4v4M11 33h6m14 0h6M15 7h5l3-5 4 8 3-3h5"/></svg><h3 data-i18n="category.auto">Fahrzeugdiagnose</h3><p data-i18n="auto.intro">Digitale Fahrzeuglösungen für Volkswagen, Audi, Škoda, SEAT und CUPRA.</p><span class="category-link"><span data-i18n="category.more">Leistung entdecken</span> <span aria-hidden="true">→</span></span></a></div></div><div class="category-actions"><a class="btn btn-primary" href="kontakt.html" data-i18n="hero.primary">Kostenloses Erstgespräch</a><a class="btn btn-ghost" href="referenzen.html" data-i18n="hero.secondary">Referenzen ansehen</a></div></section></main>
+<footer class="site-footer">
+    <a class="footer-brand" href="index.html"><img src="assets/logo.svg" alt="Mahli Digital"></a>
+    <p>info@mahlidigital.com</p>
+    <div><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></div>
+    <small>© 2026 Mahli Digital</small>
+  </footer>
 
   <script src="assets/app.js"></script>
 </body>
